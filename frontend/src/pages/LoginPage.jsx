@@ -3,8 +3,8 @@ import './LoginPage.css';
 import { authAPI } from '../api';
 
 export default function LoginPage({ onLoginSuccess }) {
-  const [email, setEmail] = useState('admin@example.com');
-  const [password, setPassword] = useState('admin123');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
@@ -53,7 +53,7 @@ export default function LoginPage({ onLoginSuccess }) {
             {loading ? 'Logging in...' : 'Login'}
           </button>
         </form>
-        <p className="info">Default: admin@example.com / admin123</p>
+        <p className="info">Login for Admin</p>
       </div>
     </div>
   );
