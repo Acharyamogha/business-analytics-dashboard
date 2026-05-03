@@ -46,6 +46,6 @@ async function createDefaultAdmin() {
 }
 
 app.listen(PORT, async () => {
-  console.log(`Server running on http://localhost:${PORT}`);
+  console.log(`Server running on port ${PORT}`);
   await createDefaultAdmin();
 });
